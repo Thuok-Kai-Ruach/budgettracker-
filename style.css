@@ -1,0 +1,52 @@
+
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f7;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Main heading */
+header {
+    background-color: #198754;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+/* Add Expense section */
+.add-expense {
+    background-color: white;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 10px;
+}
+
+/* Input fields */
+input {
+    display: block;
+    width: 95%;
+    padding: 10px;
+    margin: 10px 0 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Button */
+button {
+    background-color: #198754;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+/* Your Expenses section */
+#expenses {
+    background-color: #e2f0e9;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 10px;
+}
